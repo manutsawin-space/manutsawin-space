@@ -8,6 +8,8 @@ I’m a Software Engineering student at Burapha University. I build web tools fo
 
 [UniGrade](https://github.com/manutsawin-space/uniGrade) helps students track courses, grades, and deadlines. Set a target GPA and see what grades you’d need in the courses you haven’t finished yet.
 
+[Open the UniGrade demo](https://uni-grade-six.vercel.app/) · [View the source](https://github.com/manutsawin-space/uniGrade)
+
 <a href="https://github.com/manutsawin-space/uniGrade">
   <img src="https://raw.githubusercontent.com/manutsawin-space/uniGrade/main/outputs/uni-grade-targets-mobile.png" alt="Example UniGrade GPA planner: a 3.50 target with two courses remaining" width="320">
 </a>
