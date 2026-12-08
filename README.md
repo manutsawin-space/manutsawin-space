@@ -10,9 +10,11 @@ I’m a Software Engineering student at Burapha University. I build web tools fo
 
 [Open the UniGrade demo](https://uni-grade-six.vercel.app/) · [View the source](https://github.com/manutsawin-space/uniGrade)
 
-<a href="https://github.com/manutsawin-space/uniGrade">
-  <img src="https://raw.githubusercontent.com/manutsawin-space/uniGrade/main/outputs/uni-grade-targets-mobile.png" alt="Example UniGrade GPA planner: a 3.50 target with two courses remaining" width="320">
+<a href="https://uni-grade-six.vercel.app/">
+  <img src="https://github.com/user-attachments/assets/7f034a03-b2c1-4dbb-a7c2-48e4f1fdf6ce" alt="Current UniGrade GPA planner with fictional example courses and a target GPA of 3.00" width="900">
 </a>
+
+*Live UniGrade interface shown with fictional example data.*
 
 ## More projects
 
